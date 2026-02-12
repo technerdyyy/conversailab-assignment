@@ -1,0 +1,23 @@
+
+server terminal:
+POST /auth/login
+[OTP] Session w87xo generated: 489112
+POST /auth/login -> 200 (115ms)
+POST /auth/verify-otp
+POST /auth/verify-otp -> 200 (5ms)
+POST /auth/token
+POST /auth/token -> 200 (33ms)
+GET /protected
+GET /protected -> 200 (16ms)
+
+postman response:
+{
+    "message": "Access granted",
+    "user": {
+        "email": "kaguyarides@gmail.com",
+        "sessionId": "w87xo",
+        "iat": 1770902612,
+        "exp": 1770903512
+    },
+    "success_flag": "FLAG-a2FndXlhcmlkZXNAZ21haWwuY29tX0NPTVBMRVRFRF9BU1NJR05NRU5U"
+}
